@@ -1,10 +1,13 @@
 # Day 1: Linux, users and permissions
 
-What I built: ...
+What I built: Created a Bash script to create two text files (secret.txt and shared.txt), set different file permissions using chmod, and display their permissions and logged-in username.
 
-What it printed: ...
+What it printed: The script displayed:
+- secret.txt permissions: 600
+- shared.txt permissions: 644
+- Logged-in user: roshni2006slg-creator
 
-What I learned: ...
+What I learned: Learned about Linux file permissions, chmod, ls -l, file permission numbers (600 and 644), and commands like whoami and stat. Also understood how to control who can read or modify files
 
 ![output](output_day1.png)
 
