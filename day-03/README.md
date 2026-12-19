@@ -1,10 +1,10 @@
 # Day 3: How the web talks: HTTP
 
-What I built: ...
+What I built: A Python script (headers.py) to check HTTP response headers and identify missing security headers in a web application.
 
-What it printed: ...
+What it printed: Status: 200 OK. It displayed the response headers and identified 5 missing security headers: Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Strict-Transport-Security and Referrer-Policy.
 
-What I learned: ...
+What I learned: I learned how HTTP response headers work, how to check them using Python, and how security headers help protect web applications from common attacks
 
 ![output](output_day3.png)
 
