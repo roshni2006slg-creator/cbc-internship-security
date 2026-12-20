@@ -1,10 +1,14 @@
 # Day 4: Passwords and hashing
 
-What I built: ...
+What I built: Implemented secure password hashing using PBKDF2-HMAC-SHA256 with a random salt.
 
-What it printed: ...
+What it printed: - Stored value length: 97 characters
+- Same password, different stored value: True
+- Right password: True
+- Wrong password: False
+- Plain SHA-256 hash of 'password': 5e884898da280471...
 
-What I learned: ...
+What I learned: Learned how password hashing, random salts, PBKDF2 and secure password verification protect stored passwords.
 
 ![output](output_day4.png)
 
