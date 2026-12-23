@@ -1,10 +1,16 @@
 # Day 6: OWASP Top 10 and your lab
 
-What I built: ...
+What I built: I built a Python-based OWASP Top 10 security mapper that tests different pages of a practice web application and identifies potential security risks such as SQL injection, XSS, broken access control, and security misconfiguration.
 
-What it printed: ...
+What it printed: 200  /login       -> A03 Injection (SQL) and A07 Identification and authentication failures
+200  /search?q=pen -> A03 Injection (XSS: input shown as HTML)
+200  /comments    -> A03 Injection (stored XSS)
+200  /admin       -> A01 Broken access control
+200  /            -> A05 Security misconfiguration (headers, debug)
 
-What I learned: ...
+Also in the code: A02 Cryptographic failures (plain passwords) and a secret key written in app.py.
+
+What I learned: I learned about the OWASP Top 10 security risks and how to identify common web application vulnerabilities. I also learned how to use Python to test application routes and map security issues to their corresponding OWASP categories.
 
 ![output](output_day6.png)
 
