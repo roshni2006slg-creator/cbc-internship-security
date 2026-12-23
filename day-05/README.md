@@ -1,10 +1,13 @@
 # Day 5: File integrity checker
 
-What I built: ...
+What I built: I built a file integrity checker using Python and SHA-256 hashing. It creates a baseline of files and detects whether any files are added, changed, or deleted.
 
-What it printed: ...
+What it printed: Baseline saved for 3 files
+NEW      backdoor.sh
+CHANGED  config.txt
+DELETED  old.txt
 
-What I learned: ...
+What I learned: I learned how to use SHA-256 hashing to check file integrity, create file snapshots, and detect new, modified, and deleted files using Python.
 
 ![output](output_day5.png)
 
