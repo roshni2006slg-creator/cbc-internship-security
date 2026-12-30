@@ -1,10 +1,13 @@
 # Day 7: SQL injection and the fix
 
-What I built: ...
+What I built: I created a Python program using SQLite to demonstrate SQL injection. I compared an unsafe login function with a secure login function using parameterized queries.
 
-What it printed: ...
+What it printed: - Normal login, bad code: ('asha',)
+- Attack, bad code: ('admin',) – logged in as admin without the password.
+- Attack, fixed code: None
+- Normal login, fixed: ('asha',)
 
-What I learned: ...
+What I learned: I learned how SQL injection allows attackers to bypass login authentication. I also learned that parameterized queries (?) prevent SQL injection by treating user input as data instead of SQL code.
 
 ![output](output_day7.png)
 
