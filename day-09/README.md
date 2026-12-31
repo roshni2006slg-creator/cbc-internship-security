@@ -1,10 +1,10 @@
 # Day 9: Log analysis: spot a brute force
 
-What I built: ...
+What I built: I built a Python log analysis script using regular expressions and Counter to detect possible brute-force login attempts by analyzing failed and successful login records for each IP address
 
-What it printed: ...
+What it printed: The script analyzed 80 log lines, identifying 25 failed logins and 55 successful logins. IP address 203.0.113.9 triggered an alert with 12 failed logins and 0 successful logins, indicating a possible brute-force attack.
 
-What I learned: ...
+What I learned: I learned how to use Python for log analysis, extract IP addresses using regular expressions, count failed and successful login attempts, and identify suspicious activity using a threshold-based detection method.
 
 ![output](output_day9.png)
 
